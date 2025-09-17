@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Guia Básico de Ações</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f6f8; color: #333; }
+  header { background: #003366; color: white; padding: 20px; text-align: center; }
+  nav { background: #0055a5; padding: 10px; }
+  nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+  nav a:hover { text-decoration: underline; }
+  section { padding: 20px; max-width: 900px; margin: auto; background: white; margin-top: 20px; box-shadow: 0 0 8px #ccc; }
+  table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+  th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+  th { background: #0055a5; color: white; }
+  footer { text-align: center; padding: 15px; margin-top: 30px; font-size: 0.9em; color: #666; }
+  h1, h2 { color: #003366; }
+</style>
+<script>
+function showPage(pageId) {
+  const pages = document.querySelectorAll('section');
+  pages.forEach(p => p.style.display = 'none');
+  document.getElementById(pageId).style.display = 'block';
+  window.scrollTo(0,0);
+}
+window.onload = () => showPage('home');
+</script>
+</head>
+<body>
+
+<header>
+  <h1>Guia Básico de Ações</h1>
+</header>
+
+<nav>
+  <a href="#" onclick="showPage('home')">Home</a>
+  <a href="#" onclick="showPage('sobre')">O que são ações?</a>
+  <a href="#" onclick="showPage('melhores')">Melhores ações</a>
+  <a href="#" onclick="showPage('analise')">Como analisar</a>
+  <a href="#" onclick="showPage('contato')">Contato</a>
+</nav>
+
+<section id="home">
+  <h2>Bem-vindo ao Guia Básico de Ações</h2>
+  <p>Este site foi criado para te ajudar a entender o mercado de ações de forma simples e objetiva.</p>
+  <p>Navegue pelo menu para aprender sobre o que são ações, como analisar e conhecer as melhores opções para investir.</p>
+</section>
+
+<section id="sobre" style="display:none;">
+  <h2>O que são ações?</h2>
+  <p>Ações são pequenas partes de uma empresa que você pode comprar para se tornar sócio dela.</p>
+  <p>Quando a empresa cresce, o valor da ação tende a subir, e você pode receber parte dos lucros através de dividendos.</p>
+</section>
+
+<section id="melhores" style="display:none;">
+  <h2>Melhores ações para investir</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Ticker</th>
+        <th>Setor</th>
+        <th>Dividend Yield (%)</th>
+        <th>Liquidez Média Diária</th>
+        <th>P/L</th>
+        <th>ROE (%)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Banco do Brasil</td>
+        <td>BBAS3</td>
+        <td>Financeiro</td>
+        <td>6,5</td>
+        <td>15M</td>
+        <td>9,8</td>
+        <td>17</td>
+      </tr>
+      <tr>
+        <td>Vale</td>
+        <td>VALE3</td>
+        <td>Mineração</td>
+        <td>7,2</td>
+        <td>45M</td>
+        <td>8,5</td>
+        <td>23</td>
+      </tr>
+      <tr>
+        <td>Petrobras</td>
+        <td>PETR4</td>
+        <td>Energia</td>
+        <td>5,9</td>
+        <td>50M</td>
+        <td>7,2</td>
+        <td>14</td>
+      </tr>
+      <tr>
+        <td>Itaú Unibanco</td>
+        <td>ITUB4</td>
+        <td>Financeiro</td>
+        <td>4,3</td>
+        <td>40M</td>
+        <td>11,3</td>
+        <td>19</td>
+      </tr>
+      <tr>
+        <td>Ambev</td>
+        <td>ABEV3</td>
+        <td>Bebidas</td>
+        <td>3,5</td>
+        <td>20M</td>
+        <td>18,0</td>
+        <td>25</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="analise" style="display:none;">
+  <h2>Como analisar uma ação</h2>
+  <h3>P/L (Preço sobre Lucro)</h3>
+  <p>Indica quantos anos o investidor levaria para receber o lucro investido. Valores menores indicam ação mais barata.</p>
+  
+  <h3>Dividend Yield</h3>
+  <p>Percentual de retorno pago em dividendos sobre o preço da ação. Quanto maior, melhor para quem busca renda.</p>
+  
+  <h3>ROE (Retorno sobre Patrimônio)</h3>
+  <p>Mede a rentabilidade da empresa sobre o patrimônio líquido. Quanto maior, melhor a gestão.</p>
+  
+  <h3>Liquidez</h3>
+  <p>Volume médio negociado por dia. Maior liquidez significa facilidade para comprar e vender ações.</p>
+</section>
+
+<section id="contato" style="display:none;">
+  <h2>Contato</h2>
+  <p>Quer sugerir melhorias ou tirar dúvidas? Envie um e-mail para: <a href="mailto:contato@guiadeacoes.com">contato@guiadeacoes.com</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Guia Básico de Ações - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
